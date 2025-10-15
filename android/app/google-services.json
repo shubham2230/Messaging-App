@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "25285231011",
+    "project_id": "vartalap-66f26",
+    "storage_bucket": "vartalap-66f26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25285231011:android:9a51b91c0b0e2c9172da16",
+        "android_client_info": {
+          "package_name": "com.shubham.vartalap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "25285231011-tmi9i5uhetb27fh9l0j1kqllqjp01fhq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqs5zDJeVVhNjo4uXlqOa1OEpshtmcKvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "25285231011-tmi9i5uhetb27fh9l0j1kqllqjp01fhq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
